@@ -17,8 +17,7 @@
 | Musl libc | ? | 0m24.220s |
 | Binutils | ? | 2m15.729s |
 | Kernel Headers | ? | 0m4.343s |
+| GCC | ? | 6m1.436s |
 | Libstdc++ | ? | 0m19.960s |
 | TCL | ? | 1m30.623s |
-
-| GCC | ? | 6m1.436s |
 
