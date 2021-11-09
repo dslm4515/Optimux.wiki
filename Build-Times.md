@@ -1,6 +1,6 @@
 # Desktop PC's
 ### i5-3570, 8GB RAM, NVMe 1.3
-#### Cross tools
+Cross tools
 | Package | SBU | Time |
 |---------|-----|------|
 | Kernel headers | > 1 | n/a |
@@ -11,7 +11,7 @@
 | File | ? | 0m2.603s |
 | Total Time: | ? | ? |
 
-#### Tools
+Tools
 | Package | SBU | Time |
 |---------|-----|------|
 | Musl libc | ? | 0m24.220s |
@@ -23,3 +23,8 @@
 | Expect | ? | 0m1.621s |
 | DejaGNU | ? | 0m0.006s |
 | M4 | ? | 0m3.110s |
+| Netbsd Curses | ? | 0m3.295s |
+| bash | ? | 0m4.299s |
+| bison | ? | 0m3.135s |
+| bzip2 | ? |  0m1.103s |
+| coreutils | ? | 0m13.805s |
