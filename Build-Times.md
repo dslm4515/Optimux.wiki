@@ -5,7 +5,7 @@
 |---------|-----|------|
 | Kernel headers | > 1 | n/a |
 | Binutils | 1 | 2m46.705s |
-| GCC static | ? | ? |
+| GCC static | ? | 4m55.380s |
 | Musl Libc | ? | ? |
 | GCC Final | ? | ? |
 
