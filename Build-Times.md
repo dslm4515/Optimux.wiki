@@ -7,6 +7,13 @@
 | Binutils | 1 | 2m46.705s |
 | GCC static | ? | 4m55.380s |
 | Musl Libc | ? | 0m54.995s |
-| GCC Final | ? | ? |
+| GCC Final | ? | 11m56.532s |
+| File | ? | 0m2.603s |
+| Total Time: | ? | ? |
 
+#### Tools
+| Package | SBU | Time |
+|---------|-----|------|
+| Musl libc | ? | 0m24.220s |
+| Binutils | ? | 2m15.729s |
 
