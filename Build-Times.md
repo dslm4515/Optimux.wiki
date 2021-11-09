@@ -20,4 +20,6 @@
 | GCC | ? | 6m1.436s |
 | Libstdc++ | ? | 0m19.960s |
 | TCL | ? | 1m30.623s |
-
+| Expect | ? | 0m1.621s |
+| DejaGNU | ? | 0m0.006s |
+| M4 | ? | 0m3.110s |
