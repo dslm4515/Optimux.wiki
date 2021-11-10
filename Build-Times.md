@@ -32,3 +32,14 @@ Tools
 | file | ? | 0m1.375s |
 | findutils | ? | 0m3.887s |
 | gawk | ? | 0m2.605s |
+| gettext-tiny | ? | 0m0.094s |
+| grep | ? | 0m2.543s |
+| Gzip | ? | 0m1.156s |
+| make | ? | 0m0.891s |
+| patch | ? | 0m1.524s |
+| perl | ? | 2m28.389s |
+| sed | ? | 0m1.773s |
+| Tar | ? | 0m3.744s |
+| texinfo | ? | 0m30.395s |
+| xz | ? | 0m4.656s | 
+| vim | ? | 0m19.394s |
