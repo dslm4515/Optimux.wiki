@@ -28,3 +28,7 @@ Tools
 | bison | ? | 0m3.135s |
 | bzip2 | ? |  0m1.103s |
 | coreutils | ? | 0m13.805s |
+| diffutils | ? | 0m2.631s |
+| file | ? | 0m1.375s |
+| findutils | ? | 0m3.887s |
+| gawk | ? | 0m2.605s |
