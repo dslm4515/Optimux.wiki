@@ -43,3 +43,4 @@ Tools
 | texinfo | ? | 0m30.395s |
 | xz | ? | 0m4.656s | 
 | vim | ? | 0m19.394s |
+| nano | ? | 0m2.430s |
